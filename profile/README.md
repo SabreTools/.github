@@ -19,9 +19,7 @@ The SabreTools family of projects includes multiple programs that are designed t
 
 Included in the repo there are 4 applications:
 
-- **MPF.UI** is the main GUI application for MPF. It is written using WPF as the UI framework so it is Windows-specific. It provides many features including media dumping, checking of existing output files, and IRD creation.
-
-- **MPF.Avalonia** is a work-in-progress cross-platform GUI application for MPF. It is written using Avalonia as the UI framework, allowing for Windows, Linux, and Mac vresions. When completed, it will provide many features including media dumping, checking of existing output files, and IRD creation.
+- **MPF.Avalonia (Avalonia)** and **MPF.UI (WPF)** are the co-main GUI applications for MPF. They are written in different UI frameworks, with Avalonia being cross-platform and WPF being Windows-only. They provides many features including media dumping, checking of existing output files, and IRD creation.
 
 - **MPF.CLI** is the commandline equivilent to **MPF.UI**. It allows for users to take advantage of the dumping and post-dump processing steps from the terminal instead. The application also includes an interactive mode for users who are uncomfortable with commandline flags. It is fully cross-platform, with builds available for Windows, Linux, and Mac.
 
