@@ -70,7 +70,7 @@ Included in the repo is a standalone application called **Hasher**, which acts a
 
 ### [SabreTools.RedumpLib](https://github.com/SabreTools/SabreTools.RedumpLib)
 
-**SabreTools.RedumpLib** is a reference library used to document and interact with the [Redump](https://redump.info/) website. No formal API exists for the current site, so this acts as a psuedo-API layer. It is primarily used by **MPF** to help retrieve match data.
+**SabreTools.RedumpLib** is a reference library used to document and interact with the [Redump](https://redump.info/) website. Only a minimal, read-only API exists for the current site, so this acts as a more complete psuedo-API layer. It is primarily used by **MPF** to help retrieve match data.
 
 Included in the repo is a standalone reference application called **RedumpTool**, which allows for programmatic access to the site, including the ability to supply login credentials for locked functionality.
 
